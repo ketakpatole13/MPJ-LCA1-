@@ -29,7 +29,7 @@ class Calculator {
             System.out.println("Cannot divide by zero");
     }
 
-    // MAIN METHOD (Important)
+    // MAIN METHOD 
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -69,4 +69,5 @@ class Calculator {
 
         sc.close();
     }
+
 }
